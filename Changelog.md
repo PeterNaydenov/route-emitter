@@ -1,6 +1,10 @@
 # Release History
 
 
+### 2.3.3 (2026-12-23)
+- [x] Dependency update. ask-for-promise - v. 3.2.2;
+
+
 
 ### 2.3.2 ( 2026-10-13)
 - [x] Dependency update. ask-for-promise - v. 3.2.1;
